@@ -13,6 +13,7 @@ function deleteLast() {
     let display = document.getElementById("display");
     display.value = display.value.slice(0, -1);
 }
+// Commit 5: validación de operaciones y manejo de errores
 
 function calculate() {
     try {
